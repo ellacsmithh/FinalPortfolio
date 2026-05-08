@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Campus SkillSwap recent skill listings</title>
+  <desc id="desc">Recent skill listings page showing tutoring and window washing cards with sort controls.</desc>
+  <rect width="2048" height="1024" fill="#111c2f"/>
+  <defs>
+    <linearGradient id="button" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#3f86ff"/>
+      <stop offset="1" stop-color="#8955ee"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" x2="1">
+      <stop offset="0" stop-color="#3f86ff"/>
+      <stop offset="1" stop-color="#8955ee"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#19c7e5" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <text x="102" y="96" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="#fff">Recent skill listings</text>
+  <text x="102" y="140" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#c7cfdd">Explore the newest available skills from students on campus.</text>
+
+  <text x="1595" y="112" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#9aa4b5">Sort</text>
+  <rect x="1650" y="61" width="282" height="86" rx="18" fill="#1b283b" stroke="#33455e" stroke-width="3"/>
+  <text x="1685" y="113" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#f2f5fb">Newest First</text>
+  <path d="M1891 94h20l-10 10z" fill="#c7cfdd"/>
+
+  <g transform="translate(102 250)">
+    <rect width="577" height="702" rx="20" fill="#151f31" stroke="#304059" stroke-width="2"/>
+    <rect x="48" y="48" width="165" height="56" rx="12" fill="url(#pill)"/>
+    <text x="75" y="84" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#fff">TUTORING</text>
+    <text x="48" y="152" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="800" fill="#fff">Tutoring</text>
+    <text x="48" y="204" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#9aa4b5">by @ellacsmithh</text>
+    <text x="48" y="267" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#0f1725">Math tutoring for elementary students.</text>
+    <text x="48" y="356" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="900" fill="#18c7e8" filter="url(#glow)">$30.00</text>
+    <text x="48" y="410" font-family="Arial, Helvetica, sans-serif" font-size="24" font-style="italic" fill="#a8b2c1">No reviews yet</text>
+    <text x="48" y="477" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#0f1725">Status:</text>
+    <rect x="128" y="444" width="173" height="48" rx="12" fill="#13b98d"/>
+    <text x="156" y="476" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#fff">AVAILABLE</text>
+    <text x="48" y="541" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#0f1725">Contact: Email</text>
+    <rect x="48" y="575" width="482" height="80" rx="15" fill="url(#button)"/>
+    <text x="291" y="624" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" fill="#fff">View Details →</text>
+  </g>
+
+  <g transform="translate(729 250)">
+    <rect width="577" height="702" rx="20" fill="#151f31" stroke="#304059" stroke-width="2"/>
+    <rect x="48" y="48" width="126" height="56" rx="12" fill="url(#pill)"/>
+    <text x="75" y="84" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#fff">OTHER</text>
+    <text x="48" y="152" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="800" fill="#fff">Window Washing</text>
+    <text x="48" y="204" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#9aa4b5">by @Ella</text>
+    <text x="48" y="267" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#0f1725">I can wash windows $20 an hour.</text>
+    <text x="48" y="356" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="900" fill="#18c7e8" filter="url(#glow)">$20.00</text>
+    <text x="48" y="410" font-family="Arial, Helvetica, sans-serif" font-size="24" font-style="italic" fill="#a8b2c1">No reviews yet</text>
+    <text x="48" y="477" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#0f1725">Status:</text>
+    <rect x="128" y="444" width="173" height="48" rx="12" fill="#13b98d"/>
+    <text x="156" y="476" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#fff">AVAILABLE</text>
+    <text x="48" y="541" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#0f1725">Contact: Text Message</text>
+    <rect x="48" y="575" width="482" height="80" rx="15" fill="url(#button)"/>
+    <text x="291" y="624" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" fill="#fff">View Details →</text>
+  </g>
+</svg>

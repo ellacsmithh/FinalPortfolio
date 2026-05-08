@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="1156" viewBox="0 0 1010 1156" role="img" aria-labelledby="title desc">
+    <title id="title">n8n Google Form service request fields</title>
+    <desc id="desc">A Google Form asking for client name, email, service address, and service need details.</desc>
+    <rect width="1010" height="1156" fill="#f2edf8"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+        <rect x="0" y="0" width="1010" height="272" fill="#ffffff"/>
+        <rect x="0" y="0" width="4" height="272" fill="#4285f4"/>
+        <text x="42" y="83" fill="#222222" font-size="32">Client full name</text>
+        <text x="272" y="83" fill="#d93025" font-size="32">*</text>
+        <text x="42" y="168" fill="#777777" font-size="28">Short answer text</text>
+        <line x1="42" y1="190" x2="764" y2="190" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="2 3"/>
+
+        <rect x="0" y="298" width="1010" height="272" fill="#ffffff"/>
+        <text x="42" y="382" fill="#222222" font-size="32">Client email address</text>
+        <text x="338" y="382" fill="#d93025" font-size="32">*</text>
+        <text x="42" y="468" fill="#777777" font-size="28">Short answer text</text>
+        <line x1="42" y1="490" x2="764" y2="490" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="2 3"/>
+
+        <rect x="0" y="598" width="1010" height="272" fill="#ffffff"/>
+        <text x="42" y="681" fill="#222222" font-size="32">Service address</text>
+        <text x="278" y="681" fill="#d93025" font-size="32">*</text>
+        <text x="42" y="768" fill="#777777" font-size="28">Short answer text</text>
+        <line x1="42" y1="789" x2="764" y2="789" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="2 3"/>
+
+        <rect x="0" y="897" width="1010" height="259" fill="#ffffff"/>
+        <text x="42" y="980" fill="#222222" font-size="32">Description of service need including available dates and times</text>
+        <text x="943" y="980" fill="#d93025" font-size="32">*</text>
+        <text x="42" y="1066" fill="#777777" font-size="28">Long answer text</text>
+        <line x1="42" y1="1087" x2="1000" y2="1087" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="2 3"/>
+    </g>
+</svg>

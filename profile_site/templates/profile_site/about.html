@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}About | Ella Smith{% endblock %}
+
+{% block content %}
+<section class="content-section about-page-section">
+    <div class="container">
+        <div class="section-heading">
+            <p class="eyebrow mb-2">About Page</p>
+            <h1>About Me</h1>
+        </div>
+        <div class="card education-card border-0 shadow-sm mb-4">
+            <div class="row g-0 align-items-stretch">
+                <div class="col-lg-5">
+                    <div class="education-photo-wrap h-100">
+                        <img src="{% static 'images/education-photo.JPG' %}" alt="Ella Smith with fellow Baylor students by the Baylor statue" class="education-photo img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="card-body p-4 p-lg-5 h-100">
+                        <div class="education-copy">
+                            <div class="education-item">
+                                <p class="education-label mb-2">Degree</p>
+                                <h2 class="education-value mb-0">{{ profile.education.degree }}</h2>
+                            </div>
+                            <div class="education-item">
+                                <p class="education-label mb-2">School</p>
+                                <p class="education-text mb-0">{{ profile.education.school }}</p>
+                            </div>
+                            <div class="education-item">
+                                <p class="education-label mb-2">Graduation</p>
+                                <p class="education-text mb-0">{{ profile.education.graduation }}</p>
+                            </div>
+                            <div class="education-item">
+                                <p class="education-label mb-2">Favorite Courses</p>
+                                <ul class="education-list mb-0">
+                                    {% for course in profile.education.favorite_courses %}
+                                        <li>{{ course }}</li>
+                                    {% endfor %}
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row g-4">
+            {% for card in profile.about_cards %}
+                <div class="col-12">
+                    <div class="card info-card border-0 shadow-sm">
+                        <div class="row g-0 align-items-center">
+                            <div class="col-md-4">
+                                <div class="card-illustration-wrap">
+                                    <img src="{% static card.image %}" alt="{{ card.image_alt }}" class="card-illustration img-fluid">
+                                </div>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body p-4 p-lg-5">
+                                    <h2 class="card-title mb-3">{{ card.title }}</h2>
+                                    <p class="card-text mb-0">{{ card.description }}</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endblock %}

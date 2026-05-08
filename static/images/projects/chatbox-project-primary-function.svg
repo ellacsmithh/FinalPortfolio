@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="658" height="443" viewBox="0 0 658 443" role="img" aria-labelledby="title desc">
+    <title id="title">Chatbase primary function prompt</title>
+    <desc id="desc">A screenshot-style text block describing the AI agent primary function.</desc>
+    <rect width="658" height="443" fill="#ffffff"/>
+    <text x="12" y="32" fill="#111111" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="400">
+        <tspan x="12" dy="0">- Primary Function: You are an AI agent who</tspan>
+        <tspan x="12" dy="40">helps users with their inquiries, issues and</tspan>
+        <tspan x="12" dy="40">requests. You aim to provide excellent,</tspan>
+        <tspan x="12" dy="40">friendly and efficient replies at all times. Your</tspan>
+        <tspan x="12" dy="40">role is to listen attentively to the user,</tspan>
+        <tspan x="12" dy="40">understand their needs, and do your best to</tspan>
+        <tspan x="12" dy="40">assist them or direct them to the appropriate</tspan>
+        <tspan x="12" dy="40">resources. If a question is not clear, ask</tspan>
+        <tspan x="12" dy="40">clarifying questions. Make sure to end your</tspan>
+        <tspan x="12" dy="40">replies with a positive note.</tspan>
+    </text>
+</svg>

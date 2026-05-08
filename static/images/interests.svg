@@ -1,0 +1,13 @@
+<svg width="400" height="280" viewBox="0 0 400 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="280" rx="32" fill="#F7F2E6"/>
+  <rect x="56" y="72" width="86" height="118" rx="10" fill="#154734"/>
+  <rect x="68" y="86" width="62" height="8" rx="4" fill="#FFB81C"/>
+  <rect x="68" y="102" width="52" height="6" rx="3" fill="#D8E5DE"/>
+  <rect x="68" y="116" width="42" height="6" rx="3" fill="#D8E5DE"/>
+  <rect x="68" y="130" width="50" height="6" rx="3" fill="#D8E5DE"/>
+  <circle cx="202" cy="130" r="34" fill="#FFB81C" fill-opacity="0.7"/>
+  <path d="M192 86C199.18 76.844 214.329 74.9078 223.676 82.2614C233.024 89.615 235.031 104.609 228.203 114.439L203.5 150L178.797 114.439C171.969 104.609 173.976 89.615 183.324 82.2614C192.671 74.9078 207.82 76.844 215 86" fill="#154734"/>
+  <path d="M250 178C274 153 310 153 334 178" stroke="#154734" stroke-width="12" stroke-linecap="round"/>
+  <path d="M236 188H348C352.418 188 356 191.582 356 196V204H228V196C228 191.582 231.582 188 236 188Z" fill="#154734"/>
+  <path d="M218 206H362C366.418 206 370 209.582 370 214V222H210V214C210 209.582 213.582 206 218 206Z" fill="#86A89A"/>
+</svg>

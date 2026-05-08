@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Home | Ella Smith{% endblock %}
+
+{% block content %}
+<section class="hero-section">
+    <div class="container">
+        <div class="hero-card shadow-lg">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-4 text-center">
+                    <img src="{% static 'images/profile-photo.jpg' %}" alt="Ella Smith" class="profile-image img-fluid">
+                </div>
+                <div class="col-lg-8">
+                    <p class="eyebrow mb-2">Home Page</p>
+                    <h1 class="display-4 fw-bold mb-3">{{ profile.name }}</h1>
+                    <p class="lead subtitle mb-3">{{ profile.subtitle }}</p>
+                    <p class="hero-copy mb-0">
+                        Hi, I'm Ella! Welcome to my portfolio site! Use the tabs above to explore
+                        more about me, my background, and the projects I have been working on this
+                        semester.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

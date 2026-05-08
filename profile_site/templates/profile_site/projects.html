@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Projects | Ella Smith{% endblock %}
+
+{% block content %}
+<section class="content-section project-page-section">
+    <div class="container">
+        <div class="section-heading">
+            <p class="eyebrow mb-2">Projects Page</p>
+            <h1>Projects</h1>
+        </div>
+    </div>
+</section>
+
+<section class="content-section pt-0">
+    <div class="container">
+        <div class="row g-4">
+            {% for project in projects %}
+                <div class="col-12">
+                    <div class="card project-overview-card border-0 shadow-sm">
+                        <div class="card-body p-4 p-lg-5">
+                            <h2 class="card-title mb-3">{{ project.title }}</h2>
+                            <p class="project-body mb-4">{{ project.overview }}</p>
+                            <a href="{% url 'project_detail' project.slug %}" class="project-link-button">
+                                View Full Project Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endblock %}

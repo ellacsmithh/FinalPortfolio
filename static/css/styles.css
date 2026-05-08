@@ -1,0 +1,619 @@
+:root {
+    --baylor-green: #154734;
+    --baylor-green-dark: #0e3024;
+    --baylor-gold: #ffb81c;
+    --baylor-cream: #f9f4e8;
+    --ink: #22312b;
+    --muted: #5f7169;
+    --surface: rgba(255, 255, 255, 0.92);
+}
+
+body {
+    font-family: "Source Sans 3", sans-serif;
+    color: var(--ink);
+    background:
+        radial-gradient(circle at top left, rgba(255, 184, 28, 0.2), transparent 32%),
+        linear-gradient(180deg, #fcfbf7 0%, #f5efe2 100%);
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    font-family: "Libre Baskerville", serif;
+}
+
+a {
+    color: var(--baylor-green);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--baylor-green-dark);
+}
+
+.site-navbar {
+    background: rgba(21, 71, 52, 0.96);
+    backdrop-filter: blur(14px);
+}
+
+.site-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.78);
+    font-weight: 600;
+    padding: 0.65rem 1rem;
+    border-radius: 999px;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link.active {
+    background: rgba(255, 184, 28, 0.18);
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+.hero-section,
+.placeholder-section {
+    padding: 4.5rem 0 3rem;
+}
+
+.hero-card,
+.placeholder-card {
+    background: linear-gradient(135deg, rgba(21, 71, 52, 0.96), rgba(14, 48, 36, 0.92));
+    color: #fff;
+    border-radius: 2rem;
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-card::after,
+.placeholder-card::after {
+    content: "";
+    position: absolute;
+    inset: auto -5rem -5rem auto;
+    width: 15rem;
+    height: 15rem;
+    background: radial-gradient(circle, rgba(255, 184, 28, 0.36), transparent 68%);
+}
+
+.profile-image {
+    width: min(240px, 100%);
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid rgba(255, 255, 255, 0.68);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--baylor-gold);
+}
+
+.subtitle {
+    color: rgba(255, 255, 255, 0.86);
+    max-width: 52rem;
+}
+
+.hero-copy {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 42rem;
+}
+
+.contact-panel {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 1.25rem;
+    padding: 1.2rem;
+}
+
+.contact-panel h2 {
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+    color: var(--baylor-gold);
+}
+
+.contact-panel p,
+.contact-panel a {
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.content-section {
+    padding: 2rem 0 3rem;
+}
+
+.about-page-section {
+    padding-top: 4.5rem;
+}
+
+.project-page-section {
+    padding-top: 4.5rem;
+}
+
+.resume-section {
+    padding-top: 4.5rem;
+}
+
+.skills-hero-section {
+    padding: 4.5rem 0 4.5rem;
+}
+
+.section-heading {
+    margin-bottom: 1.5rem;
+}
+
+.section-heading h2 {
+    color: var(--baylor-green-dark);
+    font-size: clamp(2rem, 4vw, 2.6rem);
+}
+
+.section-heading h1 {
+    color: var(--baylor-green-dark);
+    font-size: clamp(2.2rem, 4.4vw, 3rem);
+}
+
+.contact-heading h1 {
+    color: #fff;
+}
+
+.info-card,
+.education-card,
+.project-card,
+.project-visual-card,
+.project-overview-card {
+    border-radius: 1.6rem;
+    overflow: hidden;
+    background: var(--surface);
+}
+
+.project-link-button {
+    display: inline-block;
+    padding: 0.9rem 1.4rem;
+    border-radius: 999px;
+    background: var(--baylor-gold);
+    color: var(--baylor-green-dark);
+    font-weight: 700;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.project-link-button:hover {
+    background: #ffd36f;
+    color: var(--baylor-green-dark);
+    transform: translateY(-1px);
+}
+
+.project-secondary-link {
+    display: inline-block;
+    padding: 0.9rem 1.4rem;
+    border-radius: 999px;
+    border: 1px solid rgba(21, 71, 52, 0.18);
+    color: var(--baylor-green-dark);
+    font-weight: 700;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.project-secondary-link:hover {
+    background: rgba(21, 71, 52, 0.06);
+    border-color: rgba(21, 71, 52, 0.28);
+    color: var(--baylor-green-dark);
+}
+
+.project-card,
+.project-visual-card {
+    padding: 1.75rem;
+}
+
+.project-overview-intro,
+.project-overview-card {
+    border-radius: 1.6rem;
+    background: var(--surface);
+}
+
+.project-overview-intro {
+    padding: 1.6rem 1.75rem;
+}
+
+.project-label {
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--baylor-green);
+    margin-bottom: 0.9rem;
+}
+
+.project-box-title {
+    color: var(--baylor-green-dark);
+    font-family: "Libre Baskerville", serif;
+    font-size: clamp(1.7rem, 3vw, 2.2rem);
+    line-height: 1.3;
+}
+
+.project-body {
+    font-size: 1.06rem;
+    line-height: 1.8;
+    color: var(--ink);
+}
+
+.project-list {
+    padding-left: 1.25rem;
+    margin-top: 0;
+}
+
+.project-list li {
+    font-size: 1.04rem;
+    line-height: 1.7;
+    color: var(--ink);
+}
+
+.project-list li + li {
+    margin-top: 0.55rem;
+}
+
+.project-overview-image {
+    width: 100%;
+    height: clamp(260px, 38vw, 430px);
+    display: block;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 1rem;
+    background: #fff;
+}
+
+.project-overview-image-wrap,
+.project-detail-image-wrap {
+    height: 100%;
+    min-height: 230px;
+    background: linear-gradient(160deg, rgba(255, 184, 28, 0.12), rgba(21, 71, 52, 0.08));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.project-detail-image {
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    border-radius: 1rem;
+    background: #fff;
+}
+
+.project-detail-gallery {
+    display: grid;
+    gap: 1rem;
+    width: 100%;
+}
+
+.project-detail-gallery-image {
+    width: 100%;
+    display: block;
+    border-radius: 1rem;
+    background: #fff;
+    border: 1px solid rgba(21, 71, 52, 0.08);
+}
+
+.project-link-group {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+}
+
+.project-tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+}
+
+.project-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.45rem 0.8rem;
+    border-radius: 999px;
+    background: rgba(21, 71, 52, 0.08);
+    color: var(--baylor-green-dark);
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+.skills-hero-simple {
+    max-width: 58rem;
+    padding-bottom: 3.75rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(21, 71, 52, 0.14);
+}
+
+.skills-hero-title {
+    font-size: clamp(2.25rem, 5vw, 4.1rem);
+    line-height: 1.16;
+    color: var(--baylor-green-dark);
+    max-width: 54rem;
+}
+
+.experience-org {
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.76rem;
+    font-weight: 700;
+}
+
+.skills-section {
+    position: relative;
+}
+
+.skill-card-simple,
+.experience-skill-simple {
+    height: 100%;
+    padding: 1.35rem 0;
+    border-top: 1px solid rgba(21, 71, 52, 0.1);
+    transition: border-color 0.22s ease;
+    animation: skillFadeUp 0.5s ease both;
+}
+
+.skill-card-simple:hover,
+.experience-skill-simple:hover {
+    border-color: rgba(21, 71, 52, 0.22);
+}
+
+.skill-card-simple h3,
+.experience-skill-simple h3 {
+    color: var(--baylor-green-dark);
+    font-size: 1.25rem;
+    margin: 0 0 0.6rem;
+}
+
+.skill-card-simple p,
+.skills-section-copy,
+.skills-story-simple p,
+.skills-closing-simple p {
+    color: var(--muted);
+    font-size: 1.03rem;
+    line-height: 1.7;
+}
+
+.professional-skill-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.7rem 1rem;
+}
+
+.professional-skill-simple {
+    min-height: 0;
+    border-bottom: 1px solid rgba(21, 71, 52, 0.1);
+    padding: 0.85rem 0;
+    display: flex;
+    align-items: center;
+    transition: border-color 0.22s ease;
+}
+
+.professional-skill-simple:hover {
+    border-color: rgba(21, 71, 52, 0.22);
+}
+
+.professional-skill-simple strong {
+    color: var(--baylor-green-dark);
+    line-height: 1.25;
+}
+
+.experience-skill-simple ul {
+    padding-left: 1.1rem;
+    margin: 1rem 0 0;
+}
+
+.experience-skill-simple li {
+    color: var(--ink);
+    line-height: 1.65;
+}
+
+.experience-skill-simple li + li {
+    margin-top: 0.55rem;
+}
+
+.experience-org {
+    color: var(--baylor-green);
+}
+
+.skills-story-simple,
+.skills-closing-simple {
+    padding: 2rem 0;
+    border-top: 1px solid rgba(21, 71, 52, 0.12);
+    border-bottom: 1px solid rgba(21, 71, 52, 0.12);
+}
+
+.skills-story-simple h2,
+.skills-closing-simple h2 {
+    color: var(--baylor-green-dark);
+    font-size: clamp(1.8rem, 3.5vw, 2.45rem);
+}
+
+@keyframes skillFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.resume-download {
+    margin-top: 1.5rem;
+}
+
+.resume-download-link {
+    display: inline-block;
+    padding: 0.9rem 1.4rem;
+    border-radius: 999px;
+    background: var(--baylor-green);
+    color: #fff;
+    font-weight: 700;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.resume-download-link:hover {
+    background: var(--baylor-green-dark);
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+.card-illustration-wrap {
+    height: 100%;
+    min-height: 230px;
+    background: linear-gradient(160deg, rgba(255, 184, 28, 0.16), rgba(21, 71, 52, 0.12));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.card-illustration {
+    max-height: 220px;
+    width: auto;
+}
+
+.education-photo-wrap {
+    min-height: 100%;
+    background: linear-gradient(160deg, rgba(255, 184, 28, 0.12), rgba(21, 71, 52, 0.08));
+}
+
+.education-photo {
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.education-copy {
+    display: grid;
+    gap: 1.25rem;
+    height: 100%;
+    align-content: center;
+}
+
+.education-item {
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid rgba(21, 71, 52, 0.12);
+}
+
+.education-item:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.education-label {
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--baylor-green);
+}
+
+.education-value {
+    color: var(--baylor-green-dark);
+    font-size: 1.5rem;
+    line-height: 1.35;
+}
+
+.education-text {
+    font-size: 1.08rem;
+    line-height: 1.7;
+    color: var(--ink);
+}
+
+.card-title {
+    color: var(--baylor-green);
+    font-size: 1.65rem;
+}
+
+.card-text,
+.placeholder-card .lead {
+    font-size: 1.08rem;
+    line-height: 1.8;
+    color: var(--ink);
+}
+
+.placeholder-card .lead,
+.placeholder-card h1 {
+    color: #fff;
+}
+
+.education-list {
+    padding-left: 1.25rem;
+    margin-top: 0.25rem;
+}
+
+.education-list li + li {
+    margin-top: 0.55rem;
+}
+
+.education-list li {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--ink);
+}
+
+.site-footer {
+    background: #102d23;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: 991.98px) {
+    .site-navbar .navbar-nav {
+        padding-top: 1rem;
+        align-items: flex-start !important;
+    }
+
+    .hero-card,
+    .placeholder-card {
+        padding: 1.5rem;
+    }
+
+    .professional-skill-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767.98px) {
+    .hero-section,
+    .placeholder-section,
+    .skills-hero-section {
+        padding-top: 2.5rem;
+    }
+
+    .profile-image {
+        width: 190px;
+    }
+
+    .card-illustration-wrap {
+        min-height: 180px;
+    }
+
+    .education-photo {
+        min-height: 280px;
+    }
+
+    .project-detail-image {
+        min-height: 220px;
+    }
+
+    .professional-skill-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-hero-simple {
+        padding-bottom: 2.75rem;
+        margin-bottom: 1rem;
+    }
+}

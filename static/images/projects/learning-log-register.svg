@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 640" role="img" aria-labelledby="title desc">
+  <title id="title">Learning Log registration form</title>
+  <desc id="desc">Registration page with username, password, password rules, and confirmation fields.</desc>
+  <rect width="2048" height="640" fill="#fff"/>
+  <rect width="2048" height="78" fill="#f8f9fa"/>
+  <path d="M0 78h2048" stroke="#ddd"/>
+  <text x="20" y="48" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#212529">Learning Log</text>
+  <text x="218" y="47" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#777">Topics</text>
+  <text x="1845" y="47" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#777">Register</text>
+  <text x="1954" y="47" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#777">Log in</text>
+  <path d="M228 123h1592" stroke="#ddd"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#212529">
+    <text x="228" y="167">Username:</text>
+    <rect x="348" y="137" width="265" height="42" fill="#fff" stroke="#222" stroke-width="3"/>
+    <text x="620" y="167">Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only.</text>
+    <text x="228" y="240">Password:</text>
+    <rect x="342" y="211" width="265" height="42" fill="#fff" stroke="#777"/>
+    <text x="264" y="309">• Your password can’t be too similar to your other personal information.</text>
+    <text x="264" y="344">• Your password must contain at least 8 characters.</text>
+    <text x="264" y="379">• Your password can’t be a commonly used password.</text>
+    <text x="264" y="414">• Your password can’t be entirely numeric.</text>
+    <text x="228" y="474">Password confirmation:</text>
+    <rect x="479" y="445" width="265" height="42" fill="#fff" stroke="#777"/>
+    <text x="750" y="474">Enter the same password as before, for verification.</text>
+  </g>
+  <rect x="229" y="519" width="108" height="42" fill="#fff" stroke="#222" stroke-width="3"/>
+  <text x="240" y="548" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#212529">Register</text>
+</svg>

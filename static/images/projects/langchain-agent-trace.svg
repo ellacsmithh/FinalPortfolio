@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1722 1222" role="img" aria-labelledby="title desc">
+  <title id="title">LangChain agent conversation trace</title>
+  <desc id="desc">Terminal-style screenshots showing a faucet repair booking conversation with the agent.</desc>
+  <rect width="1722" height="1222" fill="#ffffff"/>
+  <defs>
+    <style>
+      .terminal { fill: #191b1c; }
+      .text { fill: #d5d5d5; font-family: "Courier New", monospace; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect class="terminal" x="18" y="15" width="1687" height="292"/>
+  <text class="text" x="30" y="48" font-size="28">&gt; I need a faucet repair</text>
+  <text class="text" x="30" y="108" font-size="28">===== AGENT TRACE =====</text>
+  <text class="text" x="30" y="174" font-size="28">FINAL RESPONSE:</text>
+  <text class="text" x="30" y="207" font-size="28">I can help with that. Do you need a quote for the faucet repair, or would you like to check availability?</text>
+  <text class="text" x="30" y="270" font-size="28">&gt; Availability</text>
+
+  <rect class="terminal" x="70" y="318" width="1535" height="247"/>
+  <text class="text" x="106" y="382" font-size="42">FINAL RESPONSE:</text>
+  <text class="text" x="106" y="426" font-size="42">What day and time would you like to schedule the faucet repair?</text>
+  <text class="text" x="106" y="517" font-size="42">&gt; Friday Afternoon</text>
+
+  <rect class="terminal" x="149" y="585" width="1376" height="523"/>
+  <text class="text" x="194" y="646" font-size="38">FINAL RESPONSE:</text>
+  <text class="text" x="194" y="689" font-size="38">I have a few openings for faucet repair this Friday afternoon:</text>
+  <text class="text" x="194" y="767" font-size="38">1. Friday 12:00 PM</text>
+  <text class="text" x="194" y="808" font-size="38">2. Friday 12:30 PM</text>
+  <text class="text" x="194" y="849" font-size="38">3. Friday 01:00 PM</text>
+  <text class="text" x="194" y="890" font-size="38">4. Friday 01:30 PM</text>
+  <text class="text" x="194" y="931" font-size="38">5. Friday 03:00 PM</text>
+  <text class="text" x="194" y="1007" font-size="38">Please reply with the option number you&apos;d like to book.</text>
+  <text class="text" x="194" y="1087" font-size="38">&gt; 2</text>
+
+  <rect class="terminal" x="30" y="1130" width="1660" height="92"/>
+  <text class="text" x="58" y="1176" font-size="28">FINAL RESPONSE:</text>
+  <text class="text" x="58" y="1208" font-size="28">Your faucet repair appointment has been successfully booked and a Google Calendar event has been created.</text>
+</svg>

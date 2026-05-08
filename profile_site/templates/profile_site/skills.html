@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+
+{% block title %}Skills | Ella Smith{% endblock %}
+
+{% block content %}
+<section class="skills-hero-section">
+    <div class="container">
+        <div class="skills-hero-simple">
+            <p class="eyebrow mb-2">Skills Page</p>
+            <h1 class="skills-hero-title mb-0">Building Business Solutions Through Technology</h1>
+        </div>
+    </div>
+</section>
+
+<section class="content-section skills-section pt-0">
+    <div class="container">
+        <div class="section-heading">
+            <p class="eyebrow mb-2">Technical Toolkit</p>
+            <h2>Technical Skills</h2>
+        </div>
+        <div class="row g-4">
+            {% for skill in skills.technical_skills %}
+                <div class="col-md-6 col-xl-4">
+                    <article class="skill-card-simple">
+                        <h3>{{ skill.name }}</h3>
+                        <p>{{ skill.description }}</p>
+                    </article>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="content-section skills-section">
+    <div class="container">
+        <div class="row g-4 align-items-start">
+            <div class="col-lg-4">
+                <div class="section-heading mb-lg-0">
+                    <p class="eyebrow mb-2">How I Work</p>
+                    <h2>Professional Skills</h2>
+                    <p class="skills-section-copy mb-0">
+                        My strongest work happens where people, process, and technology meet. These skills help me contribute thoughtfully on teams and communicate technical ideas clearly.
+                    </p>
+                </div>
+            </div>
+            <div class="col-lg-8">
+                <div class="professional-skill-grid">
+                    {% for skill in skills.professional_skills %}
+                        <div class="professional-skill-simple">
+                            <strong>{{ skill.name }}</strong>
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="content-section skills-section">
+    <div class="container">
+        <div class="section-heading">
+            <p class="eyebrow mb-2">Experience In Action</p>
+            <h2>Where I Have Applied These Skills</h2>
+        </div>
+        <div class="row g-4">
+            {% for item in skills.experience_highlights %}
+                <div class="col-lg-4">
+                    <article class="experience-skill-simple">
+                        <p class="experience-org mb-1">{{ item.organization }}</p>
+                        <h3>{{ item.role }}</h3>
+                        <ul>
+                            {% for highlight in item.highlights %}
+                                <li>{{ highlight }}</li>
+                            {% endfor %}
+                        </ul>
+                    </article>
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="content-section skills-section">
+    <div class="container">
+        <div class="skills-story-simple">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-5">
+                    <p class="eyebrow mb-2">What I Bring</p>
+                    <h2>Technology that stays connected to people</h2>
+                </div>
+                <div class="col-lg-7">
+                    <p class="mb-3">
+                        I love technology because it gives businesses a better way to make decisions, serve people, and improve everyday processes. My MIS background has taught me to look beyond the tool itself and ask how data, systems, and communication can work together.
+                    </p>
+                    <p class="mb-0">
+                        Whether I am modeling grid scenarios, supporting a change initiative, or helping students connect with employers, I bring curiosity, organization, and a collaborative mindset to the work.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="content-section skills-section pb-0">
+    <div class="container">
+        <div class="skills-closing-simple text-center">
+            <p class="eyebrow mb-2">Continuing To Grow</p>
+            <h2 class="mb-3">Always learning, always improving</h2>
+            <p class="mb-0">
+                As I prepare to graduate in May 2026, I am continuing to build technical confidence, strengthen my business perspective, and grow into the kind of professional who can help teams turn ideas into thoughtful, practical solutions. Beginning in June, I will be working for ISN in Dallas as a Business Associate.
+            </p>
+        </div>
+    </div>
+</section>
+{% endblock %}

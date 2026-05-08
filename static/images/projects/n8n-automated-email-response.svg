@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="516" viewBox="0 0 2048 516" role="img" aria-labelledby="title desc">
+    <title id="title">n8n automated email response</title>
+    <desc id="desc">A Gmail-style automated handyman service estimate and appointment options email sent through n8n.</desc>
+    <rect width="2048" height="516" fill="#ffffff"/>
+    <g font-family="Arial, Helvetica, sans-serif" fill="#2b2b2b">
+        <text x="135" y="78" font-size="42">Your Handyman Service Estimate &amp; Appointment Options</text>
+        <rect x="1180" y="48" width="93" height="34" rx="6" fill="#d8d8d8"/>
+        <text x="1189" y="72" font-size="24" fill="#444444">Trash ×</text>
+        <text x="1902" y="76" font-size="31" fill="#555555">▣</text>
+        <text x="1969" y="76" font-size="31" fill="#555555">↗</text>
+
+        <circle cx="69" cy="162" r="37" fill="#ddd6cc"/>
+        <circle cx="69" cy="150" r="16" fill="#f3d4b3"/>
+        <path d="M35 184c12-23 55-23 68 0" fill="#d8c0b0"/>
+        <text x="135" y="152" font-size="28" font-weight="700">ellacatherine2003@gmail.com</text>
+        <text x="135" y="188" font-size="24" fill="#666666">to ella_smith2</text>
+        <text x="281" y="188" font-size="20" fill="#666666">▼</text>
+        <text x="1603" y="153" font-size="24" fill="#666666">Mon, Mar 2, 7:46 PM</text>
+        <text x="1825" y="153" font-size="31" fill="#999999">☻</text>
+        <text x="1898" y="153" font-size="35" fill="#555555">↩</text>
+        <text x="1979" y="153" font-size="31" fill="#555555">⋮</text>
+
+        <rect x="135" y="203" width="1866" height="53" fill="#f6f6f6" stroke="#e1e1e1"/>
+        <text x="151" y="239" font-size="24">This message has been deleted.</text>
+        <text x="502" y="239" font-size="24" fill="#0b57d0">Restore message</text>
+
+        <text x="135" y="305" font-size="24">
+            <tspan>Hi there! This is to confirm your request for installing a ceiling fan and checking electrical outlets at 400 Baylor Ave, Apt 2A, 76706. Your preferred time is evenings next week, and</tspan>
+            <tspan x="135" dy="36">we've noted the low urgency. Our estimated cost for this service is 120 USD. We're happy to offer a few potential times for your convenience: Thursday at 4:30pm, Thursday at</tspan>
+            <tspan x="135" dy="36">5:30pm, or Saturday at 9:00am. Please let us know which slot works best for you, or if you'd like to explore other options. We look forward to assisting you!</tspan>
+        </text>
+
+        <text x="135" y="446" font-size="24">---</text>
+        <text x="135" y="483" font-size="24" font-style="italic">This email was sent automatically with</text>
+        <text x="542" y="483" font-size="24" font-style="italic" fill="#0b57d0" text-decoration="underline">n8n</text>
+    </g>
+</svg>

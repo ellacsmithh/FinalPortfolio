@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 640" role="img" aria-labelledby="title desc">
+  <title id="title">Learning Log skiing topic page</title>
+  <desc id="desc">Skiing topic page with two journal entries and edit entry links.</desc>
+  <rect width="2048" height="640" fill="#fff"/>
+  <rect width="2048" height="78" fill="#f8f9fa"/>
+  <path d="M0 78h2048" stroke="#ddd"/>
+  <text x="20" y="48" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#212529">Learning Log</text>
+  <text x="218" y="47" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#777">Topics</text>
+  <text x="1818" y="47" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#777">Hello, ella.</text>
+  <text x="1938" y="47" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#777">Log out</text>
+  <text x="226" y="170" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#212529">Skiing</text>
+  <path d="M226 207h1594" stroke="#ddd"/>
+  <text x="226" y="247" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#212529">Topic: Skiing</text>
+
+  <rect x="226" y="278" width="1594" height="194" rx="5" fill="#fff" stroke="#ddd"/>
+  <rect x="226" y="278" width="1594" height="78" rx="5" fill="#fafafa" stroke="#ddd"/>
+  <text x="256" y="329" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" fill="#212529">May 07, 2026 20:53</text>
+  <text x="570" y="329" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#06f">edit entry</text>
+  <text x="256" y="412" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#212529">I prefer downhill skiing over cross-country skiing.</text>
+
+  <rect x="226" y="496" width="1594" height="194" rx="5" fill="#fff" stroke="#ddd"/>
+  <rect x="226" y="496" width="1594" height="76" rx="5" fill="#fafafa" stroke="#ddd"/>
+  <text x="256" y="548" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" fill="#212529">May 07, 2026 20:53</text>
+  <text x="570" y="548" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#06f">edit entry</text>
+  <text x="256" y="627" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#212529">I have skiied in Montana and Colorado</text>
+</svg>

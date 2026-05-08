@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1494 232" role="img" aria-labelledby="title desc">
+  <title id="title">LangChain pricing data sheet</title>
+  <desc id="desc">Spreadsheet table showing handyman service base prices and multipliers.</desc>
+  <rect width="1494" height="232" fill="#ffffff"/>
+  <g stroke="#d8d8d8" stroke-width="2">
+    <path d="M8 0v232M211 0v232M413 0v232M657 0v232M933 0v232M1209 0v232M1484 0v232"/>
+    <path d="M0 3h1494M0 45h1494M0 87h1494M0 129h1494M0 171h1494M0 213h1494"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#050505">
+    <text x="16" y="35">service_type</text>
+    <text x="218" y="35">base_price</text>
+    <text x="420" y="35">urgent_multiplier</text>
+    <text x="664" y="35">emergency_multiplier</text>
+    <text x="940" y="35">standard_multiplier</text>
+    <text x="1216" y="35">complex_multiplier</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#050505">
+    <text x="16" y="78">ceiling fan install</text>
+    <text x="406" y="78" text-anchor="end">150</text>
+    <text x="650" y="78" text-anchor="end">1.25</text>
+    <text x="926" y="78" text-anchor="end">1.5</text>
+    <text x="1202" y="78" text-anchor="end">0.9</text>
+    <text x="1477" y="78" text-anchor="end">1.3</text>
+
+    <text x="16" y="120">faucet repair</text>
+    <text x="406" y="120" text-anchor="end">95</text>
+    <text x="650" y="120" text-anchor="end">1.25</text>
+    <text x="926" y="120" text-anchor="end">1.5</text>
+    <text x="1202" y="120" text-anchor="end">0.9</text>
+    <text x="1477" y="120" text-anchor="end">1.3</text>
+
+    <text x="16" y="162">tv mounting</text>
+    <text x="406" y="162" text-anchor="end">120</text>
+    <text x="650" y="162" text-anchor="end">1.25</text>
+    <text x="926" y="162" text-anchor="end">1.5</text>
+    <text x="1202" y="162" text-anchor="end">0.9</text>
+    <text x="1477" y="162" text-anchor="end">1.3</text>
+
+    <text x="16" y="204">drywall patch</text>
+    <text x="406" y="204" text-anchor="end">110</text>
+    <text x="650" y="204" text-anchor="end">1.25</text>
+    <text x="926" y="204" text-anchor="end">1.5</text>
+    <text x="1202" y="204" text-anchor="end">0.9</text>
+    <text x="1477" y="204" text-anchor="end">1.3</text>
+  </g>
+</svg>

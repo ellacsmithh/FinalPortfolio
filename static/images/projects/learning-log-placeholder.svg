@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">Learning Log project placeholder</title>
+  <desc id="desc">Placeholder visual for the Learning Log Django Project.</desc>
+  <rect width="960" height="640" fill="#f7f4ea"/>
+  <rect x="118" y="96" width="724" height="448" rx="24" fill="#ffffff" stroke="#d8d2bf" stroke-width="4"/>
+  <rect x="118" y="96" width="724" height="86" rx="24" fill="#154734"/>
+  <path d="M118 157h724" stroke="#154734" stroke-width="52"/>
+  <circle cx="176" cy="139" r="14" fill="#ffb81c"/>
+  <circle cx="222" cy="139" r="14" fill="#ffdc7a"/>
+  <circle cx="268" cy="139" r="14" fill="#f7f4ea"/>
+  <text x="326" y="151" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#ffffff">Learning Log</text>
+  <rect x="178" y="232" width="210" height="246" rx="16" fill="#eef3ef" stroke="#c8d3cc" stroke-width="3"/>
+  <text x="208" y="278" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#154734">Topics</text>
+  <rect x="208" y="310" width="136" height="14" rx="7" fill="#ffb81c"/>
+  <rect x="208" y="350" width="112" height="14" rx="7" fill="#90a69a"/>
+  <rect x="208" y="390" width="150" height="14" rx="7" fill="#90a69a"/>
+  <rect x="208" y="430" width="126" height="14" rx="7" fill="#90a69a"/>
+  <rect x="438" y="232" width="344" height="246" rx="16" fill="#ffffff" stroke="#d8d2bf" stroke-width="3"/>
+  <text x="468" y="278" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#154734">Journal Entries</text>
+  <rect x="468" y="318" width="260" height="14" rx="7" fill="#90a69a"/>
+  <rect x="468" y="354" width="226" height="14" rx="7" fill="#90a69a"/>
+  <rect x="468" y="390" width="284" height="14" rx="7" fill="#90a69a"/>
+  <rect x="468" y="430" width="132" height="34" rx="17" fill="#ffb81c"/>
+  <text x="480" y="454" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#154734">Add Entry</text>
+</svg>

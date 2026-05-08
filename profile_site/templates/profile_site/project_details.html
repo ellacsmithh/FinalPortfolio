@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Project Details | Ella Smith{% endblock %}
+
+{% block content %}
+<section class="content-section project-page-section">
+    <div class="container">
+        <div class="section-heading">
+            <p class="eyebrow mb-2">Individual Project Detail Page</p>
+            <h1>Project Details</h1>
+        </div>
+        {% for project in projects %}
+            <div class="card project-overview-card border-0 shadow-sm {% if not forloop.last %}mb-5{% endif %}">
+                <div class="row g-0 align-items-stretch">
+                    <div class="col-lg-5">
+                        <div class="project-detail-image-wrap h-100">
+                            {% if project.detail_images %}
+                                <div class="project-detail-gallery">
+                                    {% for detail_image in project.detail_images %}
+                                        <img
+                                            src="{% static detail_image.path %}"
+                                            alt="{{ detail_image.alt }}"
+                                            class="project-detail-gallery-image img-fluid"
+                                        >
+                                    {% endfor %}
+                                </div>
+                            {% elif project.media_type == "video" %}
+                                <video class="project-detail-image img-fluid" controls preload="metadata">
+                                    <source src="{% static project.image %}" type="video/mp4">
+                                </video>
+                            {% else %}
+                                <img
+                                    src="{% static project.image %}"
+                                    alt="{{ project.image_alt }}"
+                                    class="project-detail-image img-fluid"
+                                >
+                            {% endif %}
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="card-body p-4 p-lg-5 h-100">
+                            <div class="education-copy">
+                                <div class="education-item">
+                                    <h2 class="project-box-title mb-0">{{ project.title }}</h2>
+                                </div>
+                                <div class="education-item">
+                                    <p class="education-label mb-2">Summary</p>
+                                    <p class="education-text mb-0">{{ project.summary }}</p>
+                                </div>
+                                <div class="education-item">
+                                    <p class="education-label mb-2">Business Problem</p>
+                                    <p class="education-text mb-0">{{ project.business_problem }}</p>
+                                </div>
+                                <div class="education-item">
+                                    <p class="education-label mb-2">Tools Used</p>
+                                    <ul class="project-list mb-0">
+                                        {% for tool in project.tools_used %}
+                                            <li>{{ tool }}</li>
+                                        {% endfor %}
+                                    </ul>
+                                </div>
+                                <div class="education-item">
+                                    <p class="education-label mb-2">Key Features</p>
+                                    <ul class="project-list mb-0">
+                                        {% for feature in project.key_features %}
+                                            <li>{{ feature }}</li>
+                                        {% endfor %}
+                                    </ul>
+                                </div>
+                                <div class="education-item">
+                                    <p class="education-label mb-2">My Role</p>
+                                    <p class="education-text mb-0">{{ project.role }}</p>
+                                </div>
+                                <div class="education-item">
+                                    <p class="education-label mb-2">Biggest Challenge</p>
+                                    <p class="education-text mb-0">{{ project.challenge }}</p>
+                                </div>
+                                <div class="education-item">
+                                    <p class="education-label mb-2">What I Learned</p>
+                                    <ul class="project-list mb-0">
+                                        {% for lesson in project.learned %}
+                                            <li>{{ lesson }}</li>
+                                        {% endfor %}
+                                    </ul>
+                                </div>
+                                <div class="education-item">
+                                    <p class="education-label mb-2">Demo Link</p>
+                                    <div class="project-link-group">
+                                        <a
+                                            href="{% if project.media_type == 'video' %}{% static project.demo_link %}{% else %}{{ project.demo_link }}{% endif %}"
+                                            class="project-link-button"
+                                            target="_blank"
+                                            rel="noopener"
+                                        >
+                                            {{ project.demo_label }}
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}
